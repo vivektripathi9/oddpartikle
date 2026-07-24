@@ -605,6 +605,40 @@ ul {
     grid-template-columns: 1fr;
   }
 
+  .footer-grid {
+    gap: 2.75rem;
+    text-align: center;
+    justify-items: center;
+  }
+
+  .footer-col,
+  .footer-col--connect {
+    width: 100%;
+    max-width: 26rem;
+    justify-self: center;
+    text-align: center;
+  }
+
+  .footer-col--connect .contact-list {
+    justify-items: center;
+  }
+
+  .newsletter {
+    display: flex;
+    justify-content: center;
+  }
+
+  .newsletter-field {
+    width: 100%;
+    max-width: 25.25rem;
+    margin-inline: auto;
+  }
+
+  .footer-meta {
+    justify-content: center;
+    margin-top: 2rem;
+  }
+
   .services .section-title {
     margin-bottom: 1.5rem;
   }
@@ -652,8 +686,9 @@ ul {
   }
 
   .footer-meta {
-    margin-top: 2.5rem;
-    gap: 0.75rem 1.5rem;
+    margin-top: 1.75rem;
+    gap: 0.75rem 1.25rem;
+    justify-content: center;
   }
 }
 

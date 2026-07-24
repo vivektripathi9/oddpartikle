@@ -146,7 +146,7 @@ ul {
   --size: clamp(1.35rem, 1.6vw, 1.65rem);
   width: var(--size);
   height: var(--size);
-  border: 1.5px solid var(--color-accent);
+  border: 1.5px solid transparent;
   border-radius: 50%;
   position: relative;
   flex-shrink: 0;
@@ -157,7 +157,6 @@ ul {
 .icon-plus::after {
   content: "";
   position: absolute;
-  background: var(--color-accent);
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
@@ -171,6 +170,16 @@ ul {
 .icon-plus::after {
   width: 1.5px;
   height: 42%;
+}
+
+.menu-btn .icon-plus {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+}
+
+.menu-btn .icon-plus::before,
+.menu-btn .icon-plus::after {
+  background: #fff;
 }
 
 .menu-btn[aria-expanded="true"] .icon-plus,
@@ -413,23 +422,25 @@ ul {
 
 .service-item .icon-plus {
   border-color: var(--color-ink);
+  background: var(--color-ink);
 }
 
 .service-item .icon-plus::before,
 .service-item .icon-plus::after {
-  background: var(--color-ink);
+  background: #fff;
 }
 
 .service-item:hover .icon-plus,
 .service-item:focus-visible .icon-plus {
-  border-color: var(--color-accent);
+  border-color: var(--color-ink);
+  background: var(--color-ink);
 }
 
 .service-item:hover .icon-plus::before,
 .service-item:hover .icon-plus::after,
 .service-item:focus-visible .icon-plus::before,
 .service-item:focus-visible .icon-plus::after {
-  background: var(--color-accent);
+  background: #fff;
 }
 
 .service-panel {

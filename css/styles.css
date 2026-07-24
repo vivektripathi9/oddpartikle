@@ -66,6 +66,7 @@
   --font: "Canela Text", "Canela", Georgia, serif;
   --font-display: "Canela", "Canela Text", Georgia, serif;
   --font-desc: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-service: "Newsreader", Georgia, serif;
   --pad: clamp(1.25rem, 4.2vw, 9.75rem);
   --max: 100.5rem;
   --header-h: clamp(4.5rem, 9vw, 10.5rem);
@@ -361,7 +362,7 @@ ul {
 .text-link {
   display: inline-block;
   font-family: var(--font-display);
-  font-size: clamp(1.25rem, 2.5vw, 2.25rem);
+  font-size: clamp(1.6rem, 3.2vw, 3rem);
   letter-spacing: 0.01em;
   line-height: 1.2;
   border-bottom: 2px solid var(--color-ink);
@@ -379,7 +380,7 @@ ul {
 
 /* About */
 .about-headline {
-  margin: 0 0 clamp(1.25rem, 2.5vw, 2rem);
+  margin: 0 0 clamp(2.5rem, 5vw, 4rem);
   font-family: var(--font-display);
   font-size: clamp(1.85rem, 4.6vw, 4.35rem);
   font-weight: 400;
@@ -456,6 +457,7 @@ ul {
 
 .services .section-title {
   margin-bottom: 0;
+  font-size: clamp(2.5rem, 5.5vw, 5rem);
 }
 
 .service-list > li {
@@ -473,7 +475,8 @@ ul {
   border: 0;
   cursor: pointer;
   text-align: left;
-  font-size: clamp(1.05rem, 1.8vw, 1.5rem);
+  font-family: var(--font-service);
+  font-size: clamp(1.55rem, 2.8vw, 2.4rem);
   letter-spacing: 0.01em;
   line-height: 1.2;
   transition: color 0.2s ease;
@@ -744,7 +747,7 @@ ul {
   }
 
   .text-link {
-    font-size: clamp(1.2rem, 6vw, 1.5rem);
+    font-size: clamp(1.45rem, 7vw, 2rem);
   }
 
   .photo-strip {

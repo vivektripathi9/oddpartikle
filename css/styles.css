@@ -1,56 +1,39 @@
 /* Oddpartikle - design tokens from Figma */
 @font-face {
-  font-family: "Canela";
-  src: url("../assets/fonts/Canela-Regular.otf") format("opentype");
+  font-family: "Tiempos Headline";
+  src: url("../assets/fonts/TiemposHeadline-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tiempos Headline";
+  src: url("../assets/fonts/TiemposHeadline-Regular.otf") format("opentype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Canela";
-  src: url("../assets/fonts/Canela-Medium.otf") format("opentype");
+  font-family: "Tiempos Headline";
+  src: url("../assets/fonts/TiemposHeadline-Medium.otf") format("opentype");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Canela Text";
-  src: url("../assets/fonts/CanelaText-Regular.otf") format("opentype");
-  font-weight: 400;
+  font-family: "Tiempos Headline";
+  src: url("../assets/fonts/TiemposHeadline-Semibold.otf") format("opentype");
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Canela Text";
-  src: url("../assets/fonts/CanelaText-Medium.otf") format("opentype");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
-
-@font-face {
-  font-family: "Cormorant Garamond";
-  src: url("../assets/fonts/CormorantGaramond-Regular.ttf") format("truetype");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Cormorant Garamond";
-  src: url("../assets/fonts/CormorantGaramond-Medium.ttf") format("truetype");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Cormorant Garamond";
-  src: url("../assets/fonts/CormorantGaramond-Bold.ttf") format("truetype");
+  font-family: "Tiempos Headline";
+  src: url("../assets/fonts/TiemposHeadline-Bold.otf") format("opentype");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -63,15 +46,11 @@
   --color-accent: #ed3b34;
   --color-hero: #e6e6e6;
   --color-line: #929d9b;
-  --font: "Canela Text", "Canela", Georgia, serif;
-  --font-display: "Canela", "Canela Text", Georgia, serif;
-  --font-desc: "Cormorant Garamond", Georgia, "Times New Roman", serif;
-  --font-service: "Newsreader", Georgia, serif;
+  --font: "Tiempos Headline", Georgia, serif;
   --pad: clamp(1.25rem, 4.2vw, 9.75rem);
   --max: 100.5rem;
   --header-h: clamp(4.5rem, 9vw, 10.5rem);
 }
-
 *,
 *::before,
 *::after {
@@ -307,7 +286,7 @@ ul {
 
 .section-title {
   margin: 0 0 clamp(1.5rem, 4vw, 3rem);
-  font-family: var(--font-display);
+  font-family: var(--font);
   font-size: clamp(2.25rem, 5vw, 4.5rem);
   font-weight: 400;
   letter-spacing: 0.02em;
@@ -348,7 +327,7 @@ ul {
 }
 
 .project-name {
-  font-family: var(--font-service);
+  font-family: var(--font);
   font-size: clamp(0.9rem, 1.1vw, 1.05rem);
   letter-spacing: 0.01em;
   line-height: 1.3;
@@ -362,7 +341,7 @@ ul {
 
 .text-link {
   display: inline-block;
-  font-family: var(--font-display);
+  font-family: var(--font);
   font-size: clamp(1.6rem, 3.2vw, 3rem);
   letter-spacing: 0.01em;
   line-height: 1.2;
@@ -382,7 +361,7 @@ ul {
 /* About */
 .about-headline {
   margin: 0 0 clamp(2.5rem, 5vw, 4rem);
-  font-family: var(--font-display);
+  font-family: var(--font);
   font-size: clamp(1.85rem, 4.6vw, 4.35rem);
   font-weight: 400;
   letter-spacing: 0.01em;
@@ -392,8 +371,8 @@ ul {
 .about-lead,
 .about-purpose {
   margin: 0;
-  font-family: var(--font-desc);
-  font-weight: 500;
+  font-family: var(--font);
+  font-weight: 400;
   font-size: clamp(1.35rem, 2.8vw, 2.15rem);
   line-height: 1.35;
   letter-spacing: 0.0078em;
@@ -459,6 +438,7 @@ ul {
 .services .section-title {
   margin-bottom: 0;
   font-size: clamp(2.5rem, 5.5vw, 5rem);
+  font-weight: 300;
 }
 
 .service-list > li {
@@ -476,8 +456,9 @@ ul {
   border: 0;
   cursor: pointer;
   text-align: left;
-  font-family: var(--font-service);
+  font-family: var(--font);
   font-size: clamp(1.55rem, 2.8vw, 2.4rem);
+  font-weight: 300;
   letter-spacing: 0.01em;
   line-height: 1.2;
   transition: color 0.2s ease;
@@ -525,7 +506,7 @@ ul {
   overflow: hidden;
   margin: 0;
   padding: 0;
-  font-family: var(--font-desc);
+  font-family: var(--font);
   color: var(--color-muted);
   font-size: clamp(1rem, 1.4vw, 1.15rem);
   max-width: 42ch;
@@ -552,7 +533,7 @@ ul {
 
 .footer-title {
   margin: 0 0 1.5rem;
-  font-family: var(--font-display);
+  font-family: var(--font);
   font-size: clamp(1.25rem, 2vw, 1.75rem);
   font-weight: 400;
   letter-spacing: 0.01em;
